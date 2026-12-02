@@ -1,22 +1,10 @@
 ## ☆：予約済、★：行った
 
-### ★ゴッホの跳ね橋と印象派の画家たち　ヴァルラフ＝リヒャルツ美術館所蔵
-* **名古屋市立美術館**
-* 2026/09/19（土）〜2026/11/29（日）
-* [https://static.chunichi.co.jp/chunichi/pages/event/vangoghandtheimpressionists/index.html](https://static.chunichi.co.jp/chunichi/pages/event/vangoghandtheimpressionists/index.html)
-
-### ★特別展　源氏物語　王朝のかがやき
-* **京都国立博物館**
-* 2026/10/06（火）〜2026/11/29（日）
+### ☆特別展　源氏物語　王朝のかがやき
+* **東京国立博物館**
+* 2027/01/19（火）〜2027/03/14（日）
 * [https://genjiten.jp/](https://genjiten.jp/)
-	* キャンパスメンバーズは当日500円引き
-	* ☆東京国立博物館に巡回　2027/01/19（火）〜2027/03/14（日）
-
-### ★監獄建築の近代　その思想と空間
-* **建築会館ギャラリー**
-* 2026/11/14（土）〜2026/11/29（日）
-* https://museum.aij.or.jp/wordpress/?p=581
-
+	* ★京都国立博物館で実施済
 ### 書店から消えた本　絶版回収本展示会
 * **日本大学文理学部資料館展示室**
 * 2026/09/18（金）〜2026/12/04（金）
@@ -63,7 +51,7 @@
 
 ### 円山応挙と伊藤若冲
 - **相国寺承天閣美術館**
-- Ⅰ期：2026/10/17（土）〜2027/02/14（日）
+- I期：2026/10/17（土）〜2027/02/14（日）
 - II期：2027/02/20（土）〜2027/06/20（日）
 - https://www.shokoku-ji.jp/museum/exhibition/okyo-jakuchu2026/
 ### 少女漫画・インフィニティ 萩尾望都×山岸凉子×大和和紀 三人展
@@ -118,6 +106,11 @@
 * 2027/07/17（土）～2027/09/12（日）
 * [https://art.nikkei.com/michizane/](https://art.nikkei.com/michizane/)
 	* 九州国立博物館に巡回予定
+
+### 特別展「皇室と刀剣」
+* **皇居三の丸尚蔵館**
+* 2027/07/22（木）〜2027/10/11（月祝）
+* [https://shozokan.nich.go.jp/exhibitions/2027swords](https://shozokan.nich.go.jp/exhibitions/2027swords)
 
 ### 鳥獣戯画（仮称）
 - **サントリー美術館**
