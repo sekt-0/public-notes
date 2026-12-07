@@ -1,15 +1,5 @@
 ## ☆：予約済、★：行った
 
-### ☆特別展　源氏物語　王朝のかがやき
-* **東京国立博物館**
-* 2027/01/19（火）〜2027/03/14（日）
-* [https://genjiten.jp/](https://genjiten.jp/)
-	* ★京都国立博物館で実施済
-### 書店から消えた本　絶版回収本展示会
-* **日本大学文理学部資料館展示室**
-* 2026/09/18（金）〜2026/12/04（金）
-* [https://chs.nihon-u.ac.jp/information/museum/2026/09/17/33961/](https://chs.nihon-u.ac.jp/information/museum/2026/09/17/33961/)
-
 ### ★大徳寺　本朝無双之禅苑
 * **東京国立博物館**
 * 2026/10/14（水）〜2026/12/06（日）
@@ -20,7 +10,7 @@
 * 2026/09/09（水）〜2026/12/13（日）
 * [https://www.ntv.co.jp/louvre2026/](https://www.ntv.co.jp/louvre2026/)
 
-### 仮説と検証ー展覧会の設営の為の展覧会
+### ★仮説と検証ー展覧会の設営の為の展覧会
 - **多摩美術大学上野毛キャンパス**
 - 2026/11/15（日）〜2026/12/16（水）
 - https://alumni.tama-art-univ.or.jp/news/event/%E4%BB%AE%E8%AA%AC%E3%81%A8%E6%A4%9C%E8%A8%BC%E3%83%BC%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%81%AE%E8%A8%AD%E5%96%B6%E3%81%AE%E7%82%BA%E3%81%AE%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%83%BC%E6%9D%B1%E4%BA%AC
@@ -39,7 +29,7 @@
 * 2026/10/17（土）〜2027/01/17（日）
 * [https://www.printing-museum.org/collection/exhibition/g20261017.php](https://www.printing-museum.org/collection/exhibition/g20261017.php)
 
-### ★皇室の至宝—美いづるところ
+### ★★皇室の至宝—美いづるところ
 * **皇居三の丸尚蔵館**
 * 2026/11/03（火祝）〜2027/01/24（日）
 * https://shozokan.nich.go.jp/feature/grand-opening/beauty/
@@ -77,11 +67,31 @@
 * 2026/03/14（土）〜2027/02/28（日）
 * [https://www.expo70-park.jp/event/74555/](https://www.expo70-park.jp/event/74555/)
 
+### ☆特別展　源氏物語　王朝のかがやき
+* **東京国立博物館**
+* 2027/01/19（火）〜2027/03/14（日）
+* [https://genjiten.jp/](https://genjiten.jp/)
+	* ★京都国立博物館で実施済
 ### オルセー美術館所蔵　いまを生きる歓び
 * **東京都美術館**
 * 2026/11/14（土）〜2027/03/28（日）
 * [https://art.nikkei.com/orsay2627/](https://art.nikkei.com/orsay2627/)
 	* 12月8日(火)〜12月18日(金)の平日のみ大学生無料
+
+### 開館30周年記念 没後100年 クロード・モネ展
+* **アサヒグループ大山崎山荘美術館**
+* 2026/03/20（金祝）〜2027/04/11（日）
+* [https://www.asahigroup-oyamazaki.com/exhibition/monet/](https://www.asahigroup-oyamazaki.com/exhibition/monet/)
+
+### 開館30周年記念 萩尾望都展 ―欧州への憧憬
+* **アサヒグループ大山崎山荘美術館**
+* 2026/12/19（土）〜2027/04/11（日）
+* [https://www.asahigroup-oyamazaki.com/exhibition/hagiomoto/](https://www.asahigroup-oyamazaki.com/exhibition/hagiomoto/)
+
+### やまと絵ルネサンス 「古」偏愛の19世紀
+* **板橋区立美術館**
+* 2027/03/06（土）〜2027/04/18（日）
+* [https://www.city.itabashi.tokyo.jp/artmuseum/4000016/4002027/4002036.html](https://www.city.itabashi.tokyo.jp/artmuseum/4000016/4002027/4002036.html)
 
 ### ☆大ゴッホ展 アルルの跳ね橋展
 * **神戸市立博物館**
