@@ -68,6 +68,11 @@
 * [https://genjiten.jp/](https://genjiten.jp/)
 	* ★京都国立博物館で実施済
 
+### 国宝 動植綵絵 いろどりの世界
+* **皇居三の丸尚蔵館**
+* 2027/02/04（木）〜2027/03/14（日）
+* [https://shozokan.nich.go.jp/feature/grand-opening/jakuchu/](https://shozokan.nich.go.jp/feature/grand-opening/jakuchu/)
+
 ### オルセー美術館所蔵　いまを生きる歓び
 * **東京都美術館**
 * 2026/11/14（土）〜2027/03/28（日）
