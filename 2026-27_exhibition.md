@@ -112,7 +112,12 @@
 * [https://daikanouha2027.exhibit.jp/](https://daikanouha2027.exhibit.jp/)
 	* キャンパスメンバーズは当日500円引きかもしれない
 
-### 京都特別展「菅原道真」
+### 特別展「変身」―からだが変わる。わたしが変わる。
+* **日本科学未来館**
+* 2027/04/23（金）〜2027/08/31（火）
+* [https://www.ntv.co.jp/henshinten/](https://www.ntv.co.jp/henshinten/)
+
+### 特別展「菅原道真」
 * **東京国立博物館**
 * 2027/07/17（土）～2027/09/12（日）
 * [https://art.nikkei.com/michizane/](https://art.nikkei.com/michizane/)
