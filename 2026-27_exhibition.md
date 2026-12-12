@@ -24,12 +24,12 @@
 * 2026/10/17（土）〜2027/01/17（日）
 * [https://www.printing-museum.org/collection/exhibition/g20261017.php](https://www.printing-museum.org/collection/exhibition/g20261017.php)
 
-### ★★皇室の至宝—美いづるところ
+### ★★☆皇室の至宝—美いづるところ
 * **皇居三の丸尚蔵館**
 * 2026/11/03（火祝）〜2027/01/24（日）
 * https://shozokan.nich.go.jp/feature/grand-opening/beauty/
 
-### ☆円山応挙　リアルの先へ 空間革命
+### ★円山応挙　リアルの先へ 空間革命
 * **江戸東京博物館**
 * 2026/11/28（土）〜2027/01/24（日）
 * [https://okyo2026-27.jp/](https://okyo2026-27.jp/)
@@ -112,6 +112,12 @@
 * **アーティゾン美術館**
 * 2027/02/23（火祝）〜2027/05/30（日）
 * [https://www.artizon.museum/exhibition/detail/615](https://www.artizon.museum/exhibition/detail/615)
+
+### 特別展 ワンニャン対決！ 犬と猫の日本美術史
+* **三井記念美術館**
+* 2027/04/13（火）〜2027/06/20（日）
+* [https://www.artagenda.jp/exhibition/detail/13084](https://www.artagenda.jp/exhibition/detail/13084)　
+	* ↑は仮ページ
 
 ### 京都国立博物館開館130周年記念 特別展　大狩野派
 * **京都国立博物館**
