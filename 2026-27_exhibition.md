@@ -1,14 +1,5 @@
 ## ☆：予約済、★：行った
 
-### ★ルーヴル美術館展　ルネサンス
-* **国立新美術館**
-* 2026/09/09（水）〜2026/12/13（日）
-* [https://www.ntv.co.jp/louvre2026/](https://www.ntv.co.jp/louvre2026/)
-
-### ★仮説と検証ー展覧会の設営の為の展覧会
-- **多摩美術大学上野毛キャンパス**
-- 2026/11/15（日）〜2026/12/16（水）
-- https://alumni.tama-art-univ.or.jp/news/event/%E4%BB%AE%E8%AA%AC%E3%81%A8%E6%A4%9C%E8%A8%BC%E3%83%BC%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%81%AE%E8%A8%AD%E5%96%B6%E3%81%AE%E7%82%BA%E3%81%AE%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%83%BC%E6%9D%B1%E4%BA%AC
 ### シンシナティ美術館展 ～アメリカに渡ったヨーロッパの至宝～
 * **上野の森美術館**
 * 2026/10/10（土）〜2027/01/10（日）
@@ -37,7 +28,7 @@
 ### 円山応挙大図鑑
 * **加島美術**
 * 2027/01/09（土）〜2027/02/07（日）
-* [https://prtimes.jp/main/html/rd/p/000000044.000012878.html](https://prtimes.jp/main/html/rd/p/000000044.000012878.html)
+* https://www.kashima-arts.co.jp/exhibitions/okyo-daizukan/
 	* 土日は日時指定
 	* マスク必須
 
@@ -81,7 +72,7 @@
 * 2027/02/04（木）〜2027/03/14（日）
 * [https://shozokan.nich.go.jp/feature/grand-opening/jakuchu/](https://shozokan.nich.go.jp/feature/grand-opening/jakuchu/)
 
-### オルセー美術館所蔵　いまを生きる歓び
+### ★オルセー美術館所蔵　いまを生きる歓び
 * **東京都美術館**
 * 2026/11/14（土）〜2027/03/28（日）
 * [https://art.nikkei.com/orsay2627/](https://art.nikkei.com/orsay2627/)
